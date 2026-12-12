@@ -1,0 +1,31 @@
+{
+    "name": "zoom wiggle waggle demo",
+    "version": "0.0.1",
+    "manifest_version": 2,
+    "description": "urgo sum egit.",
+    "homepage_url": "https://sheeptester.github.io",
+    "icons": {
+        "48": "icon.png"
+    },
+    "default_locale": "en",
+    "browser_action": {
+        "default_icon": "icon.png",
+        "default_title": "Flunker smuck",
+        "default_popup": "index.html"
+    },
+    "permissions": [
+        "chrome://favicon/",
+        "clipboardRead",
+        "clipboardWrite",
+        "contentSettings",
+        "contextMenus",
+        "cookies",
+        "idle",
+        "management",
+        "notifications",
+        "tabs",
+        "background",
+        "alarms",
+        "storage"
+    ]
+}
